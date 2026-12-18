@@ -1,0 +1,4 @@
+etf,days,beta_VIX,se_beta,p_beta,gamma_AbVol,se_gamma,p_gamma,pct_per_VIX_point,pct_if_volume_doubles,fit_corr_squared
+SPY,8455,0.0296,0.0023,0.0,0.2028,0.0379,0.0,3.0091,15.0925,0.3612
+DIA,7200,0.0275,0.0037,0.0,0.1939,0.0474,0.0,2.7845,14.3849,0.2255
+QQQ,6916,0.0245,0.0037,0.0,0.429,0.0787,0.0,2.4826,34.6274,0.2748
